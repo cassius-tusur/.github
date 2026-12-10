@@ -59,3 +59,5 @@ Cassius можно интегрировать в игры на **Unity** и **Go
 | [AIGenerator](https://github.com/cassius-tusur/cassius-ai-generation) | Создание и дополнение элементов истории с помощью ИИ с учётом контекста сюжета. |
 | [Map.Core](https://github.com/cassius-tusur/cassius-map) | Построение карты мира по локациям и проходам между ними. |
 | [Map-Unity](https://github.com/cassius-tusur/cassius-unity-map) | Отображение готовой карты мира в Unity. |
+
+Проект создан в рамках ГПО ТУСУР, ЭМИС-2401 "Автоматическая генерация нарратива"
